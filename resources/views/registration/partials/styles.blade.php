@@ -75,7 +75,11 @@
     .btn:disabled { background: #93c5fd; cursor: wait; }
 
     .alert { margin-bottom: 18px; padding: 12px 14px; border-radius: 6px; font-size: 14px; line-height: 1.45; }
-    .alert-error { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+    .alert-success {
+    background: #f0fdf4;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+    }
 
     .below { margin: 20px 0 0; text-align: center; font-size: 14px; }
     .below a { color: #64748b; text-decoration: none; }

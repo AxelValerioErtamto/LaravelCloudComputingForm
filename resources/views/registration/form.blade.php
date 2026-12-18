@@ -17,12 +17,8 @@
             <p>Registration Form</p>
         </header>
 
-        <form method="POST" action="{{ route('registration.store', [], false) }}" class="card-body" id="registration-form">
-            @csrf
-
-            @if (session('mail_error'))
-                <div class="alert alert-error" role="alert">{{ session('mail_error') }}</div>
-            @endif
+        <form method="POST" class="card-body" id="registration-form">
+            <div id="auth-message" role="alert" hidden></div>
 
             <div class="field">
                 <label for="name">Full Name</label>
@@ -72,13 +68,5 @@
 
     <p class="below"><a href="{{ url('/') }}">← Back to axelv.my.id</a></p>
 
-    <script>
-        // Prevent double submissions (and double emails) while the request is in flight.
-        document.getElementById('registration-form').addEventListener('submit', function () {
-            var btn = document.getElementById('submit-btn');
-            btn.disabled = true;
-            btn.textContent = 'Registering…';
-        });
-    </script>
 </body>
 </html>
