@@ -3,11 +3,19 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\RegistrationController;
 
-// Homepage goes straight to the registration form
 Route::redirect('/', '/registration');
 
-// Cloud Computing 2025 registration
-Route::get('/registration', [RegistrationController::class, 'create'])->name('registration.create');
-Route::get('/registration/sent', [RegistrationController::class, 'sent'])->name('registration.sent');
-Route::get('/registration/confirm/{token}', [RegistrationController::class, 'confirm'])->name('registration.confirm');
+// Registration
+Route::get('/registration', [RegistrationController::class, 'create'])
+    ->name('registration.create');
+
+// Login
+Route::view('/login', 'login')->name('login');
+
+// Dashboard
 Route::view('/dashboard', 'dashboard')->name('dashboard');
+
+// Preserve previously issued Laravel confirmation links
+Route::get('/registration/confirm/{token}', [
+    RegistrationController::class, 'confirm'
+])->name('registration.confirm');

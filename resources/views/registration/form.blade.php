@@ -63,6 +63,10 @@
             </div>
 
             <button type="submit" class="btn" id="submit-btn">Register for Cloud Computing 2025</button>
+            <p class="auth-link">
+                Already have an account?
+                <a href="/login">Login here</a>
+            </p>
         </form>
     </main>
 
