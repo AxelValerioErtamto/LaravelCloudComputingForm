@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Register · Cloud Computing 2025</title>
     @include('registration.partials.styles')
+    @vite(['resources/js/app.js'])
 </head>
 <body>
     <main class="card">
